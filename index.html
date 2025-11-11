@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Falih Pangestu | Portofolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <header>
+        <nav>
+            <h1 class="logo"><span>Portofolio</span></h1>
+            <ul>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#projects">Projek</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section id="home" class="hero">
+            <div class="overlay"></div>
+            <div class="profile-container fade-in">
+                <div class="profile-photo">
+                    <img src="image/profil.jpg" alt="Foto Profil Falih Pangestu">
+                </div>
+                <div class="profile-info">
+                    <h2>Halo, Saya Falih Pangestu</h2>
+                    <p class="intro">
+                        Mahasiswa <strong>Teknik Informatika</strong> di 
+                        <strong>Politeknik Negeri Pontianak</strong> yang suka mengembangkan tampilan website interaktif dan sistem informasi sederhana.
+                    </p>
+                    <div class="btn-container">
+                        <a href="#projects" class="btn">Lihat Proyek</a>
+                        <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="about fade-in">
+            <h2>Tentang Saya</h2>
+            <p>
+                Saya tertarik pada dunia pengembangan web dan desain grafis. 
+                Dalam proyek saya, saya biasanya menggunakan HTML, CSS, dan JavaScript untuk membangun website yang cepat, responsif, dan mudah digunakan. 
+                Saya juga berpengalaman menggunakan Java, Python, Microsoft Office, Canva, dan Figma.
+                <br><br>
+                Saya senang bekerja dalam tim, berkomunikasi dengan baik, mampu memanjemen waktu, dapat beradaptasi cepat, serta terus belajar teknologi baru untuk meningkatkan kualitas proyek yang saya buat.
+            </p>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="projects fade-in">
+            <h2>Proyek Saya</h2>
+            <div class="project-grid">
+                <div class="card">
+                    <img src="image/project1.png" alt="Tampilan Website Profil Kampus">
+                    <div class="card-content">
+                        <h3>Website Profil Kampus</h3>
+                        <p>Website elegan untuk menampilkan profil kampus, visi misi, dan fasilitas Politeknik Negeri Pontianak.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="image/project2.png" alt="Tampilan Website Paskibra">
+                    <div class="card-content">
+                        <h3>Website Paskibra</h3>
+                        <p>Website menampilkan sejarah dan data anggota Paskibra SMA Negeri 1 Pontianak dengan desain modern.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="contact fade-in">
+            <h2>Hubungi Saya</h2>
+            <p class="contact-text">Jangan ragu untuk menghubungi saya melalui platform berikut 👇</p>
+            <div class="contact-info">
+                <div class="contact-card">
+                    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="Ikon WhatsApp">
+                    <a href="https://wa.me/628990313123" target="_blank">+62 899-0313-123</a>
+                </div>
+                <div class="contact-card">
+                    <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Ikon Instagram">
+                    <a href="https://www.instagram.com/falih.pngstu?igsh=anFjZ2RwZzJvbjN5" target="_blank">@falih.pngstu</a>
+                </div>
+                <div class="contact-card">
+                    <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Ikon Email">
+                    <a href="mailto:falihpangestuu@email.com">falihpangestuu@gmail.com</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 <strong>Falih Pangestu</strong></p>
+    </footer>
+
+    <script>
+        // Animasi muncul saat scroll
+        const fadeElements = document.querySelectorAll('.fade-in');
+        window.addEventListener('scroll', () => {
+            fadeElements.forEach(el => {
+                if (el.getBoundingClientRect().top < window.innerHeight - 100) {
+                    el.classList.add('visible');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
